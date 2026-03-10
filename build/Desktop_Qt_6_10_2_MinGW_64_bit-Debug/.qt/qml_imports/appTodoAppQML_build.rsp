@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/habee/Desktop/Habeeb/DesktopApps/TodoAppQML
+-cmake-output
+-output-file
+C:/Users/habee/Desktop/Habeeb/DesktopApps/TodoAppQML/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/qml_imports/appTodoAppQML_build.cmake
+-importPath
+C:/Users/habee/Desktop/Habeeb/DesktopApps/TodoAppQML/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug
+-importPath
+C:/Users/habee/Desktop/Habeeb/DesktopApps/TodoAppQML/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/TodoAppQML
+-importPath
+C:/Qt/6.10.2/mingw_64/qml
+-qrcFiles
+C:/Users/habee/Desktop/Habeeb/DesktopApps/TodoAppQML/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qmake_TodoAppQML.qrc
+C:/Users/habee/Desktop/Habeeb/DesktopApps/TodoAppQML/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/appTodoAppQML_raw_qml_0.qrc

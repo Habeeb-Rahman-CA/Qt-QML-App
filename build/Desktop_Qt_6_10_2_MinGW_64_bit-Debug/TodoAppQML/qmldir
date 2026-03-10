@@ -1,0 +1,6 @@
+module TodoAppQML
+typeinfo appTodoAppQML.qmltypes
+prefer :/qt/qml/TodoAppQML/
+Main 254.0 Main.qml
+depends QtQuick
+
